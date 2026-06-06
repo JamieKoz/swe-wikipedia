@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Software Engineering Topic Map</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <h1>Software Engineering Topic Map</h1>
+        <p class="lead">
+          A simple expandable roadmap. Open a pathway, then a topic, then subtopics,
+          and finally click into the page you want.
+        </p>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="view-controls">
+        <h2 class="topics-title">Learning Pathways</h2>
+        <button id="open-graph-view" class="view-toggle" type="button">
+          Open Tree Graph View
+        </button>
+      </div>
+
+      <section class="roadmap-list">
+        <details class="tree-details pathway-node">
+          <summary>Foundational</summary>
+          <ul class="tree-list">
+            <li>
+              <details class="tree-details topic-node">
+                <summary>Low-Level & Object-Oriented Design (OOD)</summary>
+                <ul class="tree-list">
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Programming Paradigms</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/low-level-ood/programming-paradigms--object-oriented-programming-oop.html">Object-Oriented Programming (OOP)</a></li>
+                        <li><a class="tree-leaf-link" href="topics/low-level-ood/programming-paradigms--functional-programming-fp.html">Functional Programming (FP)</a></li>
+                        <li><a class="tree-leaf-link" href="topics/low-level-ood/programming-paradigms--procedural-programming.html">Procedural programming</a></li>
+                        <li><a class="tree-leaf-link" href="topics/low-level-ood/programming-paradigms--declarative-programming.html">Declarative programming</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Design Principles</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/low-level-ood/design-principles--solid-principles-srp-ocp-lsp-isp-dip.html">SOLID principles: SRP, OCP, LSP, ISP, DIP</a></li>
+                        <li><a class="tree-leaf-link" href="topics/low-level-ood/design-principles--dry-kiss-and-yagni.html">DRY, KISS, and YAGNI</a></li>
+                        <li><a class="tree-leaf-link" href="topics/low-level-ood/design-principles--composition-over-inheritance.html">Composition over inheritance</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Gang of Four Design Patterns</summary>
+                      <ul class="tree-list">
+                        <li>
+                          <details class="tree-details">
+                            <summary>Creational</summary>
+                            <ul class="tree-list">
+                              <li><a class="tree-leaf-link" href="topics/low-level-ood/gof-design-patterns--creational--singleton.html">Singleton</a></li>
+                              <li><a class="tree-leaf-link" href="topics/low-level-ood/gof-design-patterns--creational--factory-method.html">Factory Method</a></li>
+                              <li><a class="tree-leaf-link" href="topics/low-level-ood/gof-design-patterns--creational--abstract-factory.html">Abstract Factory</a></li>
+                              <li><a class="tree-leaf-link" href="topics/low-level-ood/gof-design-patterns--creational--builder.html">Builder</a></li>
+                              <li><a class="tree-leaf-link" href="topics/low-level-ood/gof-design-patterns--creational--prototype.html">Prototype</a></li>
+                            </ul>
+                          </details>
+                        </li>
+                        <li>
+                          <details class="tree-details">
+                            <summary>Structural</summary>
+                            <ul class="tree-list">
+                              <li><a class="tree-leaf-link" href="topics/low-level-ood/gof-design-patterns--structural--adapter.html">Adapter</a></li>
+                              <li><a class="tree-leaf-link" href="topics/low-level-ood/gof-design-patterns--structural--bridge.html">Bridge</a></li>
+                              <li><a class="tree-leaf-link" href="topics/low-level-ood/gof-design-patterns--structural--composite.html">Composite</a></li>
+                              <li><a class="tree-leaf-link" href="topics/low-level-ood/gof-design-patterns--structural--decorator.html">Decorator</a></li>
+                              <li><a class="tree-leaf-link" href="topics/low-level-ood/gof-design-patterns--structural--facade.html">Facade</a></li>
+                              <li><a class="tree-leaf-link" href="topics/low-level-ood/gof-design-patterns--structural--flyweight.html">Flyweight</a></li>
+                              <li><a class="tree-leaf-link" href="topics/low-level-ood/gof-design-patterns--structural--proxy.html">Proxy</a></li>
+                            </ul>
+                          </details>
+                        </li>
+                        <li>
+                          <details class="tree-details">
+                            <summary>Behavioral</summary>
+                            <ul class="tree-list">
+                              <li><a class="tree-leaf-link" href="topics/low-level-ood/gof-design-patterns--behavioral--strategy.html">Strategy</a></li>
+                              <li><a class="tree-leaf-link" href="topics/low-level-ood/gof-design-patterns--behavioral--observer.html">Observer</a></li>
+                              <li><a class="tree-leaf-link" href="topics/low-level-ood/gof-design-patterns--behavioral--command.html">Command</a></li>
+                              <li><a class="tree-leaf-link" href="topics/low-level-ood/gof-design-patterns--behavioral--iterator.html">Iterator</a></li>
+                              <li><a class="tree-leaf-link" href="topics/low-level-ood/gof-design-patterns--behavioral--state.html">State</a></li>
+                              <li><a class="tree-leaf-link" href="topics/low-level-ood/gof-design-patterns--behavioral--template-method.html">Template Method</a></li>
+                              <li><a class="tree-leaf-link" href="topics/low-level-ood/gof-design-patterns--behavioral--mediator.html">Mediator</a></li>
+                            </ul>
+                          </details>
+                        </li>
+                      </ul>
+                    </details>
+                  </li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="tree-details topic-node">
+                <summary>Concurrency & Parallelism</summary>
+                <ul class="tree-list">
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Foundations</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/concurrency-parallelism/foundations--threads-vs-processes.html">Threads vs. processes</a></li>
+                        <li><a class="tree-leaf-link" href="topics/concurrency-parallelism/foundations--concurrency-vs-parallelism.html">Concurrency vs. parallelism</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Asynchronous Patterns</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/concurrency-parallelism/asynchronous-patterns--event-loops.html">Event loops</a></li>
+                        <li><a class="tree-leaf-link" href="topics/concurrency-parallelism/asynchronous-patterns--promises-futures.html">Promises/Futures</a></li>
+                        <li><a class="tree-leaf-link" href="topics/concurrency-parallelism/asynchronous-patterns--async-await.html">Async/Await</a></li>
+                        <li><a class="tree-leaf-link" href="topics/concurrency-parallelism/asynchronous-patterns--reactive-programming-rx.html">Reactive programming (Rx)</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Synchronization & Safety</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/concurrency-parallelism/synchronization-and-safety--locks-mutexes-semaphores-monitors-read-write-locks.html">Locks, mutexes, semaphores, monitors, read/write locks</a></li>
+                        <li><a class="tree-leaf-link" href="topics/concurrency-parallelism/synchronization-and-safety--race-conditions-deadlocks-livelocks-starvation.html">Race conditions, deadlocks, livelocks, starvation</a></li>
+                        <li><a class="tree-leaf-link" href="topics/concurrency-parallelism/synchronization-and-safety--thread-safety-and-shared-state-control.html">Thread safety and shared-state control</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Advanced Models</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/concurrency-parallelism/advanced-models--actor-model-erlang-akka.html">Actor model (Erlang/Akka)</a></li>
+                        <li><a class="tree-leaf-link" href="topics/concurrency-parallelism/advanced-models--csp-go-channels.html">CSP (Go channels)</a></li>
+                        <li><a class="tree-leaf-link" href="topics/concurrency-parallelism/advanced-models--fork-join-framework.html">Fork-Join framework</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="tree-details topic-node">
+                <summary>Networking, Communication, & APIs</summary>
+                <ul class="tree-list">
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Network Protocols</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/networking-apis/network-protocols--tcp-ip.html">TCP/IP</a></li>
+                        <li><a class="tree-leaf-link" href="topics/networking-apis/network-protocols--udp.html">UDP</a></li>
+                        <li><a class="tree-leaf-link" href="topics/networking-apis/network-protocols--http-1-1-http-2-http-3.html">HTTP/1.1, HTTP/2, HTTP/3</a></li>
+                        <li><a class="tree-leaf-link" href="topics/networking-apis/network-protocols--websockets.html">WebSockets</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>API Design Styles</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/networking-apis/api-design-styles--rest.html">REST</a></li>
+                        <li><a class="tree-leaf-link" href="topics/networking-apis/api-design-styles--grpc-with-protocol-buffers.html">gRPC with Protocol Buffers</a></li>
+                        <li><a class="tree-leaf-link" href="topics/networking-apis/api-design-styles--graphql.html">GraphQL</a></li>
+                        <li><a class="tree-leaf-link" href="topics/networking-apis/api-design-styles--webhooks.html">Webhooks</a></li>
+                        <li><a class="tree-leaf-link" href="topics/networking-apis/api-design-styles--rest.html">API versioning and backward compatibility</a></li>
+                        <li><a class="tree-leaf-link" href="topics/networking-apis/api-design-styles--rest.html">Idempotency and retry semantics</a></li>
+                        <li><a class="tree-leaf-link" href="topics/networking-apis/api-design-styles--rest.html">Pagination, filtering, and sorting</a></li>
+                        <li><a class="tree-leaf-link" href="topics/networking-apis/api-design-styles--rest.html">API authentication and authorization patterns</a></li>
+                        <li><a class="tree-leaf-link" href="topics/networking-apis/api-design-styles--rest.html">Rate limiting, quotas, and fairness</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Serialization Formats</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/networking-apis/serialization-formats--json-xml.html">JSON, XML</a></li>
+                        <li><a class="tree-leaf-link" href="topics/networking-apis/serialization-formats--protocol-buffers-avro-thrift-bson.html">Protocol Buffers, Avro, Thrift, BSON</a></li>
+                        <li><a class="tree-leaf-link" href="topics/networking-apis/serialization-formats--text-vs-binary-trade-offs.html">Text vs. binary trade-offs</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Service Discovery</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/networking-apis/service-discovery--mechanisms-for-dynamic-endpoint-resolution.html">Mechanisms for dynamic endpoint resolution</a></li>
+                        <li><a class="tree-leaf-link" href="topics/networking-apis/service-discovery--examples-consul-eureka.html">Examples: Consul, Eureka</a></li>
+                        <li><a class="tree-leaf-link" href="topics/networking-apis/service-discovery--mechanisms-for-dynamic-endpoint-resolution.html">Health checks and failure detection</a></li>
+                        <li><a class="tree-leaf-link" href="topics/networking-apis/service-discovery--mechanisms-for-dynamic-endpoint-resolution.html">Client-side vs. server-side discovery</a></li>
+                        <li><a class="tree-leaf-link" href="topics/networking-apis/service-discovery--examples-consul-eureka.html">DNS SRV and registry-based discovery patterns</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="tree-details topic-node">
+                <summary>Data Architecture & Storage Design</summary>
+                <ul class="tree-list">
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Database Models</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/data-architecture/database-models--relational-sql.html">Relational (SQL)</a></li>
+                        <li><a class="tree-leaf-link" href="topics/data-architecture/database-models--nosql-key-value-document-wide-column-graph.html">NoSQL: key-value, document, wide-column, graph</a></li>
+                        <li><a class="tree-leaf-link" href="topics/data-architecture/database-models--nosql-key-value-document-wide-column-graph.html">Time-series and search-oriented databases</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Storage Internals</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/data-architecture/storage-internals--b-trees-vs-lsm-trees.html">B-Trees vs. LSM-Trees</a></li>
+                        <li><a class="tree-leaf-link" href="topics/data-architecture/storage-internals--write-ahead-logging-wal.html">Write-Ahead Logging (WAL)</a></li>
+                        <li><a class="tree-leaf-link" href="topics/data-architecture/storage-internals--b-trees-vs-lsm-trees.html">Indexing and query planning fundamentals</a></li>
+                        <li><a class="tree-leaf-link" href="topics/data-architecture/storage-internals--write-ahead-logging-wal.html">Transactions and isolation levels</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Scaling Techniques</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/data-architecture/scaling-techniques--replication-leader-follower-multi-leader-leaderless.html">Replication: leader-follower, multi-leader, leaderless</a></li>
+                        <li><a class="tree-leaf-link" href="topics/data-architecture/scaling-techniques--sharding-horizontal-partitioning.html">Sharding/horizontal partitioning</a></li>
+                        <li><a class="tree-leaf-link" href="topics/data-architecture/scaling-techniques--consistent-hashing.html">Consistent hashing</a></li>
+                        <li><a class="tree-leaf-link" href="topics/data-architecture/scaling-techniques--sharding-horizontal-partitioning.html">Schema design and zero-downtime migrations</a></li>
+                        <li><a class="tree-leaf-link" href="topics/data-architecture/scaling-techniques--replication-leader-follower-multi-leader-leaderless.html">Outbox pattern and change data capture (CDC)</a></li>
+                        <li><a class="tree-leaf-link" href="topics/data-architecture/scaling-techniques--replication-leader-follower-multi-leader-leaderless.html">Backup, restore, and disaster recovery (DR)</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Analytics Architecture</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/data-architecture/analytics-architecture--oltp-vs-olap.html">OLTP vs. OLAP</a></li>
+                        <li><a class="tree-leaf-link" href="topics/data-architecture/analytics-architecture--star-and-snowflake-schemas.html">Star and snowflake schemas</a></li>
+                        <li><a class="tree-leaf-link" href="topics/data-architecture/analytics-architecture--etl-and-elt-pipelines.html">ETL and ELT pipelines</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                </ul>
+              </details>
+            </li>
+          </ul>
+        </details>
+        <details class="tree-details pathway-node">
+          <summary>Systems Architecture</summary>
+          <ul class="tree-list">
+            <li>
+              <details class="tree-details topic-node">
+                <summary>High-Level Architecture Patterns</summary>
+                <ul class="tree-list">
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Service Decomposition</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/high-level-architecture/service-decomposition--monolithic-architecture.html">Monolithic architecture</a></li>
+                        <li><a class="tree-leaf-link" href="topics/high-level-architecture/service-decomposition--monolithic-architecture.html">Modular monolith architecture</a></li>
+                        <li><a class="tree-leaf-link" href="topics/high-level-architecture/service-decomposition--microservices-architecture.html">Microservices architecture</a></li>
+                        <li><a class="tree-leaf-link" href="topics/high-level-architecture/service-decomposition--monolithic-architecture.html">Monolith-first vs. microservices trade-offs</a></li>
+                        <li><a class="tree-leaf-link" href="topics/high-level-architecture/service-decomposition--service-oriented-architecture-soa.html">Service-Oriented Architecture (SOA)</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Layering & Boundaries</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/high-level-architecture/layering-and-boundaries--layered-n-tier-architecture.html">Layered (N-tier) architecture</a></li>
+                        <li><a class="tree-leaf-link" href="topics/high-level-architecture/layering-and-boundaries--hexagonal-onion-clean-architecture.html">Hexagonal / Onion / Clean architecture</a></li>
+                        <li><a class="tree-leaf-link" href="topics/high-level-architecture/layering-and-boundaries--hexagonal-onion-clean-architecture.html">Domain-driven design (bounded contexts)</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Event-Centric Approaches</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/high-level-architecture/event-centric-approaches--event-driven-architecture-pub-sub-streaming-queues.html">Event-Driven Architecture (Pub/Sub, streaming, queues)</a></li>
+                        <li><a class="tree-leaf-link" href="topics/high-level-architecture/event-centric-approaches--cqrs-and-event-sourcing.html">CQRS and Event Sourcing</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Execution Model</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/high-level-architecture/execution-model--serverless-architecture-faas-event-driven.html">Serverless architecture (FaaS/event-driven)</a></li>
+                        <li><a class="tree-leaf-link" href="topics/high-level-architecture/execution-model--serverless-architecture-faas-event-driven.html">Architecture Decision Records (ADRs)</a></li>
+                        <li><a class="tree-leaf-link" href="topics/high-level-architecture/execution-model--serverless-architecture-faas-event-driven.html">Evolutionary architecture and fitness functions</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="tree-details topic-node">
+                <summary>Distributed Systems Concepts</summary>
+                <ul class="tree-list">
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Theorems & Consistency</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/distributed-systems/theorems-and-consistency--cap-theorem.html">CAP theorem</a></li>
+                        <li><a class="tree-leaf-link" href="topics/distributed-systems/theorems-and-consistency--pacelc-theorem.html">PACELC theorem</a></li>
+                        <li><a class="tree-leaf-link" href="topics/distributed-systems/theorems-and-consistency--strong-eventual-linearizable-and-sequential-consistency-models.html">Strong, eventual, linearizable, and sequential consistency models</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Consensus & Ordering</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/distributed-systems/consensus-and-ordering--raft-paxos-zab.html">Raft, Paxos, Zab</a></li>
+                        <li><a class="tree-leaf-link" href="topics/distributed-systems/consensus-and-ordering--lamport-clocks-vector-clocks-and-time-ordering.html">Lamport clocks, vector clocks, and time ordering</a></li>
+                        <li><a class="tree-leaf-link" href="topics/distributed-systems/consensus-and-ordering--truetime-style-clock-guarantees.html">TrueTime-style clock guarantees</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Distributed Transactions</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/distributed-systems/distributed-transactions--two-phase-commit-2pc.html">Two-Phase Commit (2PC)</a></li>
+                        <li><a class="tree-leaf-link" href="topics/distributed-systems/distributed-transactions--three-phase-commit-3pc.html">Three-Phase Commit (3PC)</a></li>
+                        <li><a class="tree-leaf-link" href="topics/distributed-systems/distributed-transactions--saga-orchestration-vs-choreography.html">Saga orchestration vs. choreography</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Fault Tolerance</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/distributed-systems/fault-tolerance--circuit-breakers.html">Circuit breakers</a></li>
+                        <li><a class="tree-leaf-link" href="topics/distributed-systems/fault-tolerance--retries-with-exponential-backoff-and-jitter.html">Retries with exponential backoff and jitter</a></li>
+                        <li><a class="tree-leaf-link" href="topics/distributed-systems/fault-tolerance--rate-limiting-throttling.html">Rate limiting/throttling</a></li>
+                        <li><a class="tree-leaf-link" href="topics/distributed-systems/fault-tolerance--bulkheads.html">Bulkheads</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="tree-details topic-node">
+                <summary>System Scale & Infrastructure Design</summary>
+                <ul class="tree-list">
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Traffic Distribution</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/scale-infrastructure/traffic-distribution--load-balancing-at-l4-and-l7.html">Load balancing at L4 and L7</a></li>
+                        <li><a class="tree-leaf-link" href="topics/scale-infrastructure/traffic-distribution--round-robin-least-connections-ip-hash.html">Round robin, least connections, IP hash</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Edge & Entry Points</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/scale-infrastructure/edge-and-entry-points--reverse-proxies.html">Reverse proxies</a></li>
+                        <li><a class="tree-leaf-link" href="topics/scale-infrastructure/edge-and-entry-points--api-gateways.html">API gateways</a></li>
+                        <li><a class="tree-leaf-link" href="topics/scale-infrastructure/edge-and-entry-points--authentication-ssl-termination-and-rate-limiting.html">Authentication, SSL termination, and rate limiting</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Global Delivery</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/scale-infrastructure/global-delivery--content-delivery-networks-cdns.html">Content Delivery Networks (CDNs)</a></li>
+                        <li><a class="tree-leaf-link" href="topics/scale-infrastructure/global-delivery--content-delivery-networks-cdns.html">Geo routing and latency-based routing</a></li>
+                        <li><a class="tree-leaf-link" href="topics/scale-infrastructure/global-delivery--content-delivery-networks-cdns.html">Multi-region active-active vs. active-passive</a></li>
+                        <li><a class="tree-leaf-link" href="topics/scale-infrastructure/global-delivery--content-delivery-networks-cdns.html">Edge compute and data locality</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Runtime Platform</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/scale-infrastructure/runtime-platform--containers-docker.html">Containers (Docker)</a></li>
+                        <li><a class="tree-leaf-link" href="topics/scale-infrastructure/runtime-platform--containers-docker.html">Docker architecture: images, containers, layers, registries</a></li>
+                        <li><a class="tree-leaf-link" href="topics/scale-infrastructure/runtime-platform--containers-docker.html">Dockerfile best practices: multi-stage builds and cache-friendly layers</a></li>
+                        <li><a class="tree-leaf-link" href="topics/scale-infrastructure/runtime-platform--containers-docker.html">Container networking: bridge, host, overlay, and DNS basics</a></li>
+                        <li><a class="tree-leaf-link" href="topics/scale-infrastructure/runtime-platform--containers-docker.html">Volumes and persistence: bind mounts vs. named volumes</a></li>
+                        <li><a class="tree-leaf-link" href="topics/scale-infrastructure/runtime-platform--containers-docker.html">Container security hardening: rootless, capabilities, seccomp/AppArmor</a></li>
+                        <li><a class="tree-leaf-link" href="topics/scale-infrastructure/runtime-platform--containers-docker.html">Image provenance and scanning: SBOM, signing, vulnerability checks</a></li>
+                        <li><a class="tree-leaf-link" href="topics/scale-infrastructure/runtime-platform--containers-docker.html">Resource limits and isolation: CPU/memory controls and cgroups</a></li>
+                        <li><a class="tree-leaf-link" href="topics/scale-infrastructure/runtime-platform--containers-docker.html">Local orchestration with Docker Compose</a></li>
+                        <li><a class="tree-leaf-link" href="topics/scale-infrastructure/runtime-platform--containers-docker.html">Build tooling: buildx and multi-arch images</a></li>
+                        <li><a class="tree-leaf-link" href="topics/scale-infrastructure/runtime-platform--containers-docker.html">Debugging containers: logs, exec, stats, and healthchecks</a></li>
+                        <li><a class="tree-leaf-link" href="topics/scale-infrastructure/runtime-platform--orchestration-kubernetes.html">Orchestration (Kubernetes)</a></li>
+                        <li><a class="tree-leaf-link" href="topics/scale-infrastructure/runtime-platform--service-meshes-istio-linkerd.html">Service meshes (Istio, Linkerd)</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                </ul>
+              </details>
+            </li>
+          </ul>
+        </details>
+        <details class="tree-details pathway-node">
+          <summary>Production Excellence</summary>
+          <ul class="tree-list">
+            <li>
+              <details class="tree-details topic-node">
+                <summary>Caching & Performance Optimization</summary>
+                <ul class="tree-list">
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Caching Layers</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/caching-performance/caching-layers--client-browser-cache.html">Client/browser cache</a></li>
+                        <li><a class="tree-leaf-link" href="topics/caching-performance/caching-layers--cdn-edge-cache.html">CDN/edge cache</a></li>
+                        <li><a class="tree-leaf-link" href="topics/caching-performance/caching-layers--reverse-proxy-cache.html">Reverse proxy cache</a></li>
+                        <li><a class="tree-leaf-link" href="topics/caching-performance/caching-layers--application-cache.html">Application cache</a></li>
+                        <li><a class="tree-leaf-link" href="topics/caching-performance/caching-layers--distributed-cache-redis-memcached.html">Distributed cache (Redis/Memcached)</a></li>
+                        <li><a class="tree-leaf-link" href="topics/caching-performance/caching-layers--database-cache.html">Database cache</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Caching Strategies</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/caching-performance/caching-strategies--cache-aside.html">Cache-aside</a></li>
+                        <li><a class="tree-leaf-link" href="topics/caching-performance/caching-strategies--write-through.html">Write-through</a></li>
+                        <li><a class="tree-leaf-link" href="topics/caching-performance/caching-strategies--write-around.html">Write-around</a></li>
+                        <li><a class="tree-leaf-link" href="topics/caching-performance/caching-strategies--write-back.html">Write-back</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Eviction Policies</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/caching-performance/eviction-policies--lru.html">LRU</a></li>
+                        <li><a class="tree-leaf-link" href="topics/caching-performance/eviction-policies--lfu.html">LFU</a></li>
+                        <li><a class="tree-leaf-link" href="topics/caching-performance/eviction-policies--fifo.html">FIFO</a></li>
+                        <li><a class="tree-leaf-link" href="topics/caching-performance/eviction-policies--ttl-based-expiration.html">TTL-based expiration</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Cache Hazards</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/caching-performance/cache-hazards--cache-stampede-thundering-herd.html">Cache stampede (thundering herd)</a></li>
+                        <li><a class="tree-leaf-link" href="topics/caching-performance/cache-hazards--cache-penetration.html">Cache penetration</a></li>
+                        <li><a class="tree-leaf-link" href="topics/caching-performance/cache-hazards--cache-avalanche.html">Cache avalanche</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="tree-details topic-node">
+                <summary>Delivery, Reliability, &amp; Operations</summary>
+                <ul class="tree-list">
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>CI/CD Foundations</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/observability-security-testing/testing-strategy--integration-testing.html">Pipeline stages: build, test, package, release</a></li>
+                        <li><a class="tree-leaf-link" href="topics/observability-security-testing/testing-strategy--contract-testing.html">Quality gates and automated verification in pipelines</a></li>
+                        <li><a class="tree-leaf-link" href="topics/observability-security-testing/testing-strategy--end-to-end-testing.html">Trunk-based development and release cadence</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Deployment Strategies</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/distributed-systems/fault-tolerance--circuit-breakers.html">Blue/green deployments</a></li>
+                        <li><a class="tree-leaf-link" href="topics/distributed-systems/fault-tolerance--rate-limiting-throttling.html">Canary and progressive rollouts</a></li>
+                        <li><a class="tree-leaf-link" href="topics/distributed-systems/fault-tolerance--retries-with-exponential-backoff-and-jitter.html">Rolling deployments and rollback planning</a></li>
+                        <li><a class="tree-leaf-link" href="topics/distributed-systems/fault-tolerance--bulkheads.html">Feature flags and decoupled releases</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Reliability Operations</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/observability-security-testing/observability--metrics.html">SLI, SLO, SLA, and error budgets</a></li>
+                        <li><a class="tree-leaf-link" href="topics/observability-security-testing/testing-strategy--chaos-engineering.html">Incident response lifecycle</a></li>
+                        <li><a class="tree-leaf-link" href="topics/observability-security-testing/testing-strategy--chaos-engineering.html">Blameless postmortems and follow-through actions</a></li>
+                        <li><a class="tree-leaf-link" href="topics/observability-security-testing/observability--logs.html">Runbooks and on-call operations</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Capacity &amp; Cost Management</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/caching-performance/caching-layers--distributed-cache-redis-memcached.html">Capacity planning and load forecasting</a></li>
+                        <li><a class="tree-leaf-link" href="topics/caching-performance/caching-layers--application-cache.html">Cost/performance trade-offs (FinOps basics)</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="tree-details topic-node">
+                <summary>Observability, Security, & Testing</summary>
+                <ul class="tree-list">
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Observability</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/observability-security-testing/observability--metrics.html">Metrics</a></li>
+                        <li><a class="tree-leaf-link" href="topics/observability-security-testing/observability--logs.html">Logs</a></li>
+                        <li><a class="tree-leaf-link" href="topics/observability-security-testing/observability--distributed-traces.html">Distributed traces</a></li>
+                        <li><a class="tree-leaf-link" href="topics/observability-security-testing/observability--distributed-traces.html">OpenTelemetry foundations</a></li>
+                        <li><a class="tree-leaf-link" href="topics/observability-security-testing/observability--metrics.html">RED/USE methods for metric design</a></li>
+                        <li><a class="tree-leaf-link" href="topics/observability-security-testing/observability--logs.html">Log correlation and trace IDs</a></li>
+                        <li><a class="tree-leaf-link" href="topics/observability-security-testing/observability--metrics.html">Alert design: symptom vs. cause alerts</a></li>
+                        <li><a class="tree-leaf-link" href="topics/observability-security-testing/observability--metrics.html">Golden signals and dashboard design</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Security by Design</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/observability-security-testing/security-by-design--identity-and-access-oauth2-oidc-jwt.html">Identity and access (OAuth2, OIDC, JWT)</a></li>
+                        <li><a class="tree-leaf-link" href="topics/observability-security-testing/security-by-design--encryption-at-rest-and-in-transit-tls.html">Encryption at rest and in transit (TLS)</a></li>
+                        <li><a class="tree-leaf-link" href="topics/observability-security-testing/security-by-design--principle-of-least-privilege.html">Principle of least privilege</a></li>
+                        <li><a class="tree-leaf-link" href="topics/observability-security-testing/security-by-design--owasp-top-10-awareness.html">OWASP Top 10 awareness</a></li>
+                        <li><a class="tree-leaf-link" href="topics/observability-security-testing/security-by-design--principle-of-least-privilege.html">Secrets management and rotation</a></li>
+                        <li><a class="tree-leaf-link" href="topics/observability-security-testing/security-by-design--owasp-top-10-awareness.html">Threat modeling basics</a></li>
+                        <li><a class="tree-leaf-link" href="topics/observability-security-testing/security-by-design--owasp-top-10-awareness.html">Software supply chain security (SCA, signed artifacts, SBOM)</a></li>
+                        <li><a class="tree-leaf-link" href="topics/observability-security-testing/security-by-design--identity-and-access-oauth2-oidc-jwt.html">API security: authorization, abuse prevention, and policy enforcement</a></li>
+                        <li><a class="tree-leaf-link" href="topics/observability-security-testing/security-by-design--owasp-top-10-awareness.html">Secure SDLC: SAST, DAST, and policy gates</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="tree-details subtopic-node">
+                      <summary>Testing Strategy</summary>
+                      <ul class="tree-list">
+                        <li><a class="tree-leaf-link" href="topics/observability-security-testing/testing-strategy--unit-testing.html">Unit testing</a></li>
+                        <li><a class="tree-leaf-link" href="topics/observability-security-testing/testing-strategy--integration-testing.html">Integration testing</a></li>
+                        <li><a class="tree-leaf-link" href="topics/observability-security-testing/testing-strategy--end-to-end-testing.html">End-to-end testing</a></li>
+                        <li><a class="tree-leaf-link" href="topics/observability-security-testing/testing-strategy--contract-testing.html">Contract testing</a></li>
+                        <li><a class="tree-leaf-link" href="topics/observability-security-testing/testing-strategy--chaos-engineering.html">Chaos engineering</a></li>
+                      </ul>
+                    </details>
+                  </li>
+                </ul>
+              </details>
+            </li>
+          </ul>
+        </details>
+      </section>
+    </main>
+
+    <section id="graph-viewer" class="graph-viewer" aria-hidden="true">
+      <div class="graph-toolbar">
+        <strong>Tree Graph View</strong>
+        <div class="graph-actions">
+          <button id="reset-graph-view" class="graph-btn" type="button">
+            Reset View
+          </button>
+          <button id="close-graph-view" class="graph-btn graph-btn-primary" type="button">
+            Back To List View
+          </button>
+        </div>
+      </div>
+      <svg id="graph-canvas" class="graph-canvas" role="img" aria-label="Interactive software engineering topic tree"></svg>
+    </section>
+
+    <script src="graph-viewer.js"></script>
+  </body>
+</html>
